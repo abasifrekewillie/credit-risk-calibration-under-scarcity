@@ -51,7 +51,7 @@ The main practical point is that a model trained on rich data and deployed on sp
 1. **Install.** From the repository root:
 
 ```bash
-   git clone https://github.com/Abbyencrypted/credit-risk-calibration-under-scarcity.git
+   git clone https://github.com/abasifrekewillie/credit-risk-calibration-under-scarcity.git
    cd credit-risk-calibration-under-scarcity
    pip install -r requirements.txt
    ```
@@ -100,7 +100,7 @@ If you use this work, please cite it as:
 
 ## Author
 
-Abasifreke Willie · [github.com/Abbyencrypted](https://github.com/Abbyencrypted)
+Abasifreke Willie · [github.com/abasifrekewillie](https://github.com/abasifrekewillie)
 
 # credit-risk-calibration-under-scarcity
 A computational study investigating the reliability and calibration of credit-risk models under incomplete, sparse and noisy borrower information.
