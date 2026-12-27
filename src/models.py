@@ -30,7 +30,7 @@ def build_pipeline(reg: str = "l2", C: float = 1.0, use_flag: bool = False,
 
     use_flag: add the 'history block missing' indicator as a feature (only informative when the
               training data itself contains missing histories, i.e. Regime B).
-    drop_*:   remove a feature block entirely (used for the Day-3 baseline comparison).
+    drop_*:   remove a feature block entirely (used for the baseline comparison).
     """
     num = list(PROFILE_NUM)
     if not drop_history:
