@@ -1,4 +1,4 @@
-"""Days 6-10: the full experiment grid. One output row per (seed, regime, model, condition, recalibration).
+"""The full experiment grid. One output row per (seed, regime, model, condition, recalibration).
 
 Regime A  "deployment degradation": train on COMPLETE data; corrupt validation/test only.
 Regime B  "adaptive": train, validation and test all corrupted by the SAME condition.
