@@ -1,4 +1,4 @@
-"""Days 2-3: full-information baseline, and 'how much does history matter?'
+"""Full-information baseline, and 'how much does history matter?'
 
 Usage:  python -m src.run_baseline [--seeds 5] [--synthetic]
 Writes: results/baseline.csv  (+ prints a mean +/- SD table)
