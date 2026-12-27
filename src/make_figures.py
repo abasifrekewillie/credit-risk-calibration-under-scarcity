@@ -1,4 +1,4 @@
-"""Days 8, 11: turn results.csv into figures and a summary table.
+"""Turn results.csv into figures and a summary table.
 
 Usage:  python -m src.make_figures [--results results/results.csv] [--outdir results/figures]
 Headline settings (everything else is a robustness check): L2 (C=1), no missingness flag, no recalibration.
